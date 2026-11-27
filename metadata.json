@@ -1,0 +1,6 @@
+{
+  "name": "BATTLE ROYALE: SURVIVAL X",
+  "description": "Professional 3D survival shooter battle royale game with realistic combat, bots, shrinking safe zone, weapons, multiplayer rooms, and training ground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
